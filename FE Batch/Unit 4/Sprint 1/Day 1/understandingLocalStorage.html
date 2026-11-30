@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding Local Storage</title>
+</head>
+<body>
+
+    <h1>Understanding Local Storage</h1>
+    
+</body>
+</html>
+
+<script>
+
+    //LocalStorage: Limited storage withing your browser to store data in key-value pair.
+    //Note: make sure key and value both are stored in string format.
+
+    //Adding data:
+    //key - string, value - string
+    localStorage.setItem("studentName", "Rakesh")
+
+    //key - string, value - number
+    localStorage.setItem("studentAge", 45)
+
+    //key - string, value - boolean
+    localStorage.setItem("isStudentMarried", true)
+
+    //key - string, value - array
+    localStorage.setItem("studentSkills", ["HTML", "CSS"])
+
+    //key - string, value - array
+    localStorage.setItem("studentAddress", {termAddress:"Noida", ParmaAddress: "Delhi"})
+
+
+
+    //Accessing/Getting Data
+    var name = localStorage.getItem("studentName")
+    console.log(name)
+    console.log(typeof name)
+
+    var age = localStorage.getItem("studentAge")
+    console.log(age)
+    console.log(typeof age)
+
+    var isMarried = localStorage.getItem("isStudentMarried")
+    console.log(isMarried)
+    console.log(typeof isMarried)
+
+    var skills = localStorage.getItem("studentSkills")
+    console.log(skills)
+    console.log(typeof skills)
+
+    //extra logic
+    var array = skills.split(",")
+    console.log(array)
+
+    var address = localStorage.getItem("studentAddress")
+    console.log(address)
+    console.log(typeof address)
+
+
+    localStorage.setItem("studentName", "Pinki")
+
+
+
+
+
+
+
+
+
+
+
+</script>

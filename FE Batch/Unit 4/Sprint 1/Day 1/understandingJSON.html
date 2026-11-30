@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding JSON</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<script>
+
+    // JSON: Javascript Object Notation
+    //Meaning: Its Javascript Object Notation in string fomat.
+
+
+    //Important Note: In real application, we use this json to communicate amongs servers.
+    //server1 -----json-----  server2
+    //client(html/css/js) ----json---server
+
+    var studentJSObject = {name: "Pink", age: 21, isPassed: true}
+    var studentJSONObject = '{"name": "Pink", "age": 21, "isPassed": true}'
+
+    //In javascript we have JSON object which has following methods:
+    //1. JSON.parse(JSON object) -> convert json Object to js object
+    //2. JSON.stringify(JS object) -> convert js object to json object
+
+
+    var employee = {name: "Pinki", age: 45, salary: "450000"}
+    console.log(employee)
+
+    var jsonObject = JSON.stringify(employee)
+    console.log(jsonObject)
+
+    var jsObject = JSON.parse(jsonObject)
+    console.log(jsObject)
+
+
+    //using json with localstorage.
+
+    localStorage.removeItem("name")
+    localStorage.removeItem("studentAddress")
+    localStorage.clear()
+
+
+
+    localStorage.setItem("skills", JSON.stringify(["HTML", "CSS"]))
+
+    var array = JSON.parse(localStorage.getItem("skills"))
+    console.log(array)
+
+
+    localStorage.setItem("student", JSON.stringify({name:"rakesh", age: 45}))
+
+    var jsStudent = JSON.parse(localStorage.getItem("student"))
+    console.log(jsStudent)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>

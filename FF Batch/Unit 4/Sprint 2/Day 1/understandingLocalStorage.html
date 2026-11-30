@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understandinhg Local Storage</title>
+</head>
+<body>
+
+    <h1>Understandinhg Local Storage</h1>
+    
+</body>
+</html>
+
+<script>
+
+
+    //LocalStorage: Limited Data Storage in format of key value pair within for Browser.
+    //Note: Here key and value are stored in string format.
+
+    //adding data:
+
+    //key - string, value - string
+    localStorage.setItem("studentName", "Rakesh")
+
+    //key - string, value - number
+    localStorage.setItem("studentAge", 45)
+
+
+    //key - string, value - boolean
+    localStorage.setItem("isMarried", true)
+
+    //key - string, value - array
+    localStorage.setItem("studentSkills", ["HTML", "CSS", "JS"])
+
+    //key - string, value - object
+    localStorage.setItem("employee", {name:"Pragya", salary: 130000.00})
+
+
+
+    //accessing/getting data:
+
+    var name = localStorage.getItem("studentName")
+    console.log(name)
+    console.log(typeof name)
+
+    var age = localStorage.getItem("studentAge")
+    console.log(age)
+    console.log(typeof age)
+
+    var isMarried = localStorage.getItem("isMarried")
+    console.log(isMarried)
+    console.log(typeof isMarried)
+
+    var skills = localStorage.getItem("studentSkills")
+    console.log(skills)
+    console.log(typeof skills)
+
+
+    // localStorage.
+
+    //extra logic to convert string into array
+    // var arraySkills = skills.split(",")
+    // console.log(arraySkills)
+
+    var employee = localStorage.getItem("employee")
+    console.log(employee)
+    console.log(typeof employee)
+
+
+
+
+</script>

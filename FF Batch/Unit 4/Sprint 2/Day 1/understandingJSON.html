@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understandinhg JSON</title>
+</head>
+<body>
+    
+</body>
+</html>
+
+<script>
+
+    //JSON - Javascript Object Notation
+    //Note: Its Javascript Object Notation in string format.
+
+    //Important Note: Its being used in real application to communicate with each other.
+    //server1  ----json---  server2
+    //client ----json---- server
+    //client ----json--- localStorage
+
+    //object in javascript
+    //var studentJsObject = {name:"Chinki", age: 23, isMarried: false}
+
+    //json object
+    //var studentJSONObject = '{"name":"Chinki", "age": 23, "isMarried": false}'
+
+    //In JSON Object you've following methods:
+    //1. JSON.parse(JSON Object) -> json to javascript object
+    //2. JSON.stringify(Javascript Object) -> javascript to json object
+
+
+    var employee = {name:"Chinki", age: 23, isMarried: false}
+    console.log(employee)
+
+    //converting js object to json object
+    var jsonObject = JSON.stringify(employee)
+    console.log(jsonObject)
+
+    //converting json object to js object
+    var jsObject = JSON.parse(jsonObject)
+    console.log(jsObject.name)
+
+
+
+    //using with localstorage.
+    
+    //removing value by key from localStorage.
+    localStorage.removeItem("StudentSkills")
+    localStorage.removeItem("isMarried")
+
+    //delete everything:
+    localStorage.clear()
+
+
+    localStorage.setItem("skills", JSON.stringify(["HTML", "CSS"]))
+
+    var array = localStorage.getItem("skills")
+    console.log(JSON.parse(array))
+
+
+    var student = {
+        name: "Pankaj Kumar",
+        age: 34,
+        isPassed: true
+    }
+
+    localStorage.setItem("student", JSON.stringify(student))
+    console.log(JSON.parse(localStorage.getItem("student")))
+
+</script>
